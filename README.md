@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/aksum.png" alt="AKSUM" width="240">
+</p>
+
 <div align="center">
   <br/>
 
@@ -104,8 +108,7 @@ site corroborates them.
 
 The interactive console is retired and not built: `internal/cli/tui.go` carries
 `//go:build ignore`, and a bare `aksum` invocation prints CLI usage. The
-per-tool TUI is disabled pending the redirect of qyvora-tui to the future AI
-orchestration layer. Use the one-shot CLI commands above.
+per-tool TUI is disabled per Decision D1 (2026-12-19): frameworks are one-shot CLIs and the interactive TUI belongs exclusively to qyvora-ai. Use the one-shot CLI commands above.
 
 ## Findings model
 
